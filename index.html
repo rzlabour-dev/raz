@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>കോട്ടക്കൽ നഗരസഭ സർവ്വേ</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam:wght@400;700&display=swap');
+
+        body {
+            font-family: 'Noto Sans Malayalam', Arial, sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .survey-container {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+            max-width: 850px;
+            width: 100%;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            color: #1a73e8;
+            font-size: 2em;
+            margin: 0;
+        }
+
+        header p {
+            color: #555;
+            font-size: 1.1em;
+            margin-top: 5px;
+        }
+
+        .form-section {
+            margin-bottom: 30px;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 25px;
+        }
+
+        .form-section:last-of-type {
+            border-bottom: none;
+        }
+
+        .form-section h2 {
+            color: #3c4043;
+            font-size: 1.5em;
+            margin-bottom: 20px;
+            border-left: 5px solid #1a73e8;
+            padding-left: 10px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 8px;
+            color: #444;
+            font-size: 1.1em;
+        }
+
+        input[type="text"],
+        input[type="number"],
+        input[type="tel"],
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 1em;
+            box-sizing: border-box;
+            transition: border-color 0.3s;
+        }
+
+        input:focus,
+        textarea:focus {
+            border-color: #1a73e8;
+            outline: none;
+            box-shadow: 0 0 5px rgba(26, 115, 232, 0.2);
+        }
+
+        .radio-group, .checkbox-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .radio-group label, .checkbox-group label {
+            font-weight: normal;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            gap: 8px;
+            font-size: 1em;
+        }
+
+        input[type="radio"], input[type="checkbox"] {
+            transform: scale(1.1);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+            color: #555;
+        }
+
+        .table-input {
+            width: 95%;
+            border: none;
+            padding: 5px;
+            font-family: 'Noto Sans Malayalam', Arial, sans-serif;
+        }
+
+        .submit-button {
+            width: 100%;
+            padding: 15px;
+            background-color: #1a73e8;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.2em;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.2s;
+            margin-top: 20px;
+        }
+
+        .submit-button:hover {
+            background-color: #1565c0;
+            transform: translateY(-2px);
+        }
+        
+        .thank-you {
+            text-align: center;
+            color: #666;
+            font-size: 1.2em;
+            margin-top: 30px;
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .survey-container {
+                padding: 20px;
+            }
+            .radio-group, .checkbox-group {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="survey-container">
+    <header>
+        <h1>കോട്ടക്കൽ നഗരസഭ</h1>
+        <p>ഡിവിഷൻ 14, ഈസ്റ്റ് വില്ലൂർ</p>
+        <p>നിങ്ങളുടെ വിവരങ്ങൾ കൃത്യമായി രേഖപ്പെടുത്തുക. ഈ സർവേ നഗരസഭയുടെ വികസന പ്രവർത്തനങ്ങൾക്കായി ഉപയോഗിക്കുന്നതാണ്.</p>
+    </header>
+
+    <form action="#" method="post">
+
+        <div class="form-section">
+            <h2>കുടുംബ വിവരങ്ങൾ</h2>
+            <div class="form-group">
+                <label for="head-name">കുടുംബനാഥന്റെ പേര്</label>
+                <input type="text" id="head-name" name="head_name" required>
+            </div>
+            <div class="form-group">
+                <label for="address">മേൽവിലാസം</label>
+                <input type="text" id="address" name="address" required>
+            </div>
+            <div class="form-group">
+                <label for="house-number">വീട് നമ്പർ</label>
+                <input type="text" id="house-number" name="house_number" required>
+            </div>
+            <div class="form-group">
+                <label for="mobile-number">മൊബൈൽ നമ്പർ</label>
+                <input type="tel" id="mobile-number" name="mobile_number" pattern="[0-9]{10}" placeholder="ഉദാ: 9876543210" required>
+            </div>
+            <div class="form-group">
+                <label for="whatsapp-number">വാട്‌സാപ്പ് നമ്പർ</label>
+                <input type="tel" id="whatsapp-number" name="whatsapp_number" pattern="[0-9]{10}" placeholder="ഉദാ: 9876543210">
+            </div>
+
+            <div class="form-group">
+                <label>വീട് നിൽക്കുന്ന ഏരിയ</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="area" value="പുന്നപ്പറമ്പ്" required> പുന്നപ്പറമ്പ്</label>
+                    <label><input type="radio" name="area" value="കൊങ്ങാച്ചീരി"> കൊങ്ങാച്ചീരി</label>
+                    <label><input type="radio" name="area" value="ഈസ്റ്റ് വില്ലൂർ"> ഈസ്റ്റ് വില്ലൂർ</label>
+                    <label><input type="radio" name="area" value="മുള്ളമട"> മുള്ളമട</label>
+                    <label><input type="radio" name="area" value="പപ്പായി"> പപ്പായി</label>
+                </div>
+            </div>
+        </div>
+        
+        <div class="form-section">
+            <h2>വീട്ടിലെ അംഗങ്ങൾ</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>പേര്</th>
+                        <th>ലിംഗം (M/F)</th>
+                        <th>വയസ്സ്</th>
+                        <th>തൊഴിൽ</th>
+                        <th>വിദ്യാഭ്യാസം</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><input type="text" class="table-input" name="member_name_1"></td>
+                        <td><input type="text" class="table-input" name="member_gender_1"></td>
+                        <td><input type="number" class="table-input" name="member_age_1"></td>
+                        <td><input type="text" class="table-input" name="member_job_1"></td>
+                        <td><input type="text" class="table-input" name="member_edu_1"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="text" class="table-input" name="member_name_2"></td>
+                        <td><input type="text" class="table-input" name="member_gender_2"></td>
+                        <td><input type="number" class="table-input" name="member_age_2"></td>
+                        <td><input type="text" class="table-input" name="member_job_2"></td>
+                        <td><input type="text" class="table-input" name="member_edu_2"></td>
+                    </tr>
+                    <tr>
+                        <td><input type="text" class="table-input" name="member_name_3"></td>
+                        <td><input type="text" class="table-input" name="member_gender_3"></td>
+                        <td><input type="number" class="table-input" name="member_age_3"></td>
+                        <td><input type="text" class="table-input" name="member_job_3"></td>
+                        <td><input type="text" class="table-input" name="member_edu_3"></td>
+                    </tr>
+                     <tr>
+                        <td><input type="text" class="table-input" name="member_name_4"></td>
+                        <td><input type="text" class="table-input" name="member_gender_4"></td>
+                        <td><input type="number" class="table-input" name="member_age_4"></td>
+                        <td><input type="text" class="table-input" name="member_job_4"></td>
+                        <td><input type="text" class="table-input" name="member_edu_4"></td>
+                    </tr>
+                     <tr>
+                        <td><input type="text" class="table-input" name="member_name_5"></td>
+                        <td><input type="text" class="table-input" name="member_gender_5"></td>
+                        <td><input type="number" class="table-input" name="member_age_5"></td>
+                        <td><input type="text" class="table-input" name="member_job_5"></td>
+                        <td><input type="text" class="table-input" name="member_edu_5"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="form-section">
+            <h2>മറ്റ് വിവരങ്ങൾ</h2>
+            <div class="form-group">
+                <label>നിലവിൽ വീട്ടിൽ പ്രവാസികളുണ്ടോ?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="pravasi" value="ഉണ്ട്" required> ഉണ്ട്</label>
+                    <label><input type="radio" name="pravasi" value="ഇല്ല"> ഇല്ല</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>റേഷൻ കാർഡ്</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="ration_card" value="മഞ്ഞ" required> മഞ്ഞ</label>
+                    <label><input type="radio" name="ration_card" value="ചുവപ്പ്"> ചുവപ്പ്</label>
+                    <label><input type="radio" name="ration_card" value="വെള്ള"> വെള്ള</label>
+                    <label><input type="radio" name="ration_card" value="നീല"> നീല</label>
+                    <label><input type="radio" name="ration_card" value="ഇല്ല"> ഇല്ല</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>കുടിവെള്ള മാർഗം</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="water_source" value="കിണർ" required> കിണർ</label>
+                    <label><input type="radio" name="water_source" value="കുഴൽ കിണർ"> കുഴൽ കിണർ</label>
+                    <label><input type="radio" name="water_source" value="മറ്റുള്ളവ"> മറ്റുള്ളവ</label>
+                    <label><input type="radio" name="water_source" value="വെള്ളം ഇല്ല"> വെള്ളം ഇല്ല</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>ആരോഗ്യം: കിടപ്പ്/മറ്റു രോഗികളുണ്ടോ?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="health_issues" value="ഉണ്ട്" required> ഉണ്ട്</label>
+                    <label><input type="radio" name="health_issues" value="ഇല്ല"> ഇല്ല</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>60 വയസ്സ് കഴിഞ്ഞ് പുതിയ പെൻഷൻ അപേക്ഷ നൽകാനുള്ളവരുണ്ടോ?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="pension_application" value="ഉണ്ട്" required> ഉണ്ട്</label>
+                    <label><input type="radio" name="pension_application" value="ഇല്ല"> ഇല്ല</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>60 വയസ്സ് കഴിഞ്ഞ് സ്ഥിരമായി മരുന്ന് കഴിക്കുന്നവരുണ്ടോ?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="regular_meds" value="ഉണ്ട്" required> ഉണ്ട്</label>
+                    <label><input type="radio" name="regular_meds" value="ഇല്ല"> ഇല്ല</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>അംഗവൈകല്യം ഉള്ളവരുണ്ടോ? ആനുകൂല്യം ലഭിച്ചിരുന്നോ?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="disability" value="ഉണ്ട്" required> ഉണ്ട്</label>
+                    <label><input type="radio" name="disability" value="ഇല്ല"> ഇല്ല</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>മുനിസിപ്പാലിറ്റിയിൽ നിന്ന് മറ്റ് ആനുകൂല്യങ്ങൾ ലഭിക്കാറുണ്ടോ?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="municipality_benefits" value="ഉണ്ട്" required> ഉണ്ട്</label>
+                    <label><input type="radio" name="municipality_benefits" value="ഇല്ല"> ഇല്ല</label>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-section">
+            <h2>വാർഡ് കൗൺസിലറുടെ സേവനം</h2>
+            <div class="form-group">
+                <label>നിലവിലെ വാർഡ് കൗൺസിലറുടെ സേവനങ്ങൾ</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="councillor_service" value="മോശം" required> മോശം</label>
+                    <label><input type="radio" name="councillor_service" value="മികച്ചത്"> മികച്ചത്</label>
+                    <label><input type="radio" name="councillor_service" value="വളരെ മികച്ചത്"> വളരെ മികച്ചത്</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>പരാതികളുണ്ടോ?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="complaint_check" value="ഉണ്ട്" required> ഉണ്ട്</label>
+                    <label><input type="radio" name="complaint_check" value="ഇല്ല"> ഇല്ല</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="complaints">പരാതി</label>
+                <textarea id="complaints" name="complaints" rows="4" placeholder="നിങ്ങളുടെ പരാതികൾ ഇവിടെ രേഖപ്പെടുത്താം..."></textarea>
+            </div>
+        </div>
+
+        <button type="submit" class="submit-button">സമർപ്പിക്കുക</button>
+
+    </form>
+
+    <div class="thank-you">
+        <p>നന്ദി</p>
+    </div>
+
+</div>
+
+</body>
+</html>
